@@ -1,0 +1,15 @@
+npm run build --workspace=ruffle-core
+npm run build --workspace=ruffle-selfhosted
+
+npm run build --workspace=ruffle-core
+npm run dev --workspace ruffle-demo
+
+cargo run  --release --package ruffle_desktop -- d:\ruffle-nightly-2026-06-12\test.swf > ruffle_log.txt 2>&1
+
+cargo run --package ruffle_desktop -- d:\ruffle-nightly-2026-06-12\speedrun1.swf > ruffle_log.txt 2>&1
+
+cargo run --package ruffle_desktop --release d:\ruffle-nightly-2026-06-12\speedrun1.swf > ruffle_log.txt 2>&1
+
+cargo run --release --package=ruffle_scanner  -- scan d:\ruffle-nightly-2026-06-12\stickwar results.csv
+
+cargo run --release --package ruffle_desktop --message-format json -- d:\ruffle-nightly-2026-06-12\speedrun1.swf > ruffle_log.jsonl 2>&1
